@@ -1,0 +1,88 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+img { max-width: 100%; height: auto; display: block; }
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1f2933;
+  background: #ffffff;
+  overflow-wrap: anywhere;
+}
+
+.site-header {
+  background: #14213d;
+  color: #ffffff;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+.brand { margin: 0; font-weight: 700; font-size: 1.1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+nav a { color: #ffffff; text-decoration: none; }
+nav a:hover, nav a:focus { text-decoration: underline; }
+
+main, footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+h1 { margin: 1.75rem 0 0.5rem; font-size: 2rem; color: #14213d; }
+h2 { margin: 0 0 0.5rem; color: #14213d; }
+h3 { margin-top: 0; }
+.promise { font-size: 1.1rem; margin-top: 0; }
+
+.hero {
+  width: 14rem;
+  margin: 1.5rem auto;
+}
+
+section { margin: 2rem 0; }
+.price-list { padding-left: 1.25rem; }
+
+.card {
+  background: #f3f6fb;
+  border: 1px solid #d5dde8;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+label { display: block; margin-top: 0.75rem; font-weight: 600; }
+input, select, button {
+  max-width: 100%;
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  margin-top: 0.25rem;
+}
+input, select {
+  border: 1px solid #9aa5b1;
+  border-radius: 4px;
+  background: #ffffff;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.55rem 1.1rem;
+  background: #14213d;
+  color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover { background: #22345f; }
+
+.estimate { margin-bottom: 0; }
+output { font-weight: 700; }
+#message { font-weight: 600; margin-bottom: 0; }
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 1.5rem;
+  border-top: 1px solid #ccd2d8;
+  color: #52606d;
+}
